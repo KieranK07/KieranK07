@@ -34,7 +34,7 @@ reverse engineering.
 
 `site`     → **[chadnerd.lol](https://chadnerd.lol)**
 <br>
-`linkedin` → **[kieran-kelly07](https://www.linkedin.com/in/kieran-kelly07/)**
+`linkedin` → **[kkellyexe](https://www.linkedin.com/in/kkellyexe/)**
 <br>
 `discord`  → **[kieron.exe](https://discord.com/users/788394648494276628)**
 
