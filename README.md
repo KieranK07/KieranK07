@@ -9,8 +9,8 @@
 ### `~$ whoami`
 
 Computer science at **Franciscan University of Steubenville**, class of 2029.
-Offensive security, low level systems, random hardware hacking and the occasional
-reverse engineering project.
+Offensive security, low level systems, random hardware hacking and occasionally
+reverse engineering.
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" />
